@@ -1,0 +1,45 @@
+package model;
+
+public class Usuario {
+
+    private int id;
+    private String nome;
+    private String login;
+    private String senha;
+    private Perfil perfil;
+
+    public Usuario(int id, String nome, String login,
+                   String senha, Perfil perfil) {
+
+        this.id = id;
+        this.nome = nome;
+        this.login = login;
+        this.senha = senha;
+        this.perfil = perfil;
+    }
+
+    public String getNome() {
+        return nome;
+    }
+
+    public Perfil getPerfil() {
+        return perfil;
+    }
+
+	public String getLogin() {
+		return login;
+	}
+
+	public void setLogin(String login) {
+		this.login = login;
+	}
+
+	public String getSenha() {
+		return senha;
+	}
+
+	public void setSenha(String senha) {
+		this.senha = senha;
+	}
+    
+}
